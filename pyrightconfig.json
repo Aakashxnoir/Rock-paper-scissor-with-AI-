@@ -1,0 +1,18 @@
+{
+  "venvPath": ".",
+  "venv": ".venv",
+  "extraPaths": [
+    "."
+  ],
+  "exclude": [
+    "**/node_modules",
+    "**/__pycache__",
+    ".venv",
+    "main_backup.py"
+  ],
+  "executionEnvironments": [
+    {
+      "root": "."
+    }
+  ]
+}
